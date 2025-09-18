@@ -1,0 +1,117 @@
+{
+    "title": "post_comments",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 1195,
+            "height": 1039,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://www.facebook.com/groups/amagerfaelledsvenner/posts/4378497869038211/?locale=da_DK",
+                    "title": "Amager Fælleds Venner | Så er valgkampen vist igang … | Facebook"
+                }
+            ],
+            "timeout": 15000,
+            "url": "https://www.facebook.com/groups/amagerfaelledsvenner/posts/4378497869038211/?locale=da_DK"
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(4) > div > div > div.html-div > div.x78zum5 i"
+                ],
+                [
+                    "xpath///*[@id=\"mount_0_0_kT\"]/div/div[1]/div/div[5]/div/div/div[2]/div/div/div/div/div/div/div/div[2]/div[2]/div/div/div/div/div/div/div/div/div/div/div/div/div[13]/div/div/div[4]/div/div/div[2]/div[2]/div/div/span/div/div/i"
+                ],
+                [
+                    "pierce/div:nth-of-type(4) > div > div > div.html-div > div.x78zum5 i"
+                ]
+            ],
+            "offsetY": 13.1875,
+            "offsetX": 1.96875
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.__fb-light-mode > div > div > div:nth-of-type(3) div.x78zum5 > div > div:nth-of-type(3) div:nth-of-type(1) > span"
+                ],
+                [
+                    "xpath///*[@id=\"mount_0_0_kT\"]/div/div[1]/div/div[5]/div/div/div[3]/div/div/div[1]/div[1]/div/div/div/div/div/div/div[1]/div/div[3]/div[1]/div/div[1]/span"
+                ],
+                [
+                    "pierce/div.__fb-light-mode > div > div > div:nth-of-type(3) div.x78zum5 > div > div:nth-of-type(3) div:nth-of-type(1) > span"
+                ],
+                [
+                    "text/Alle kommentarer"
+                ]
+            ],
+            "offsetY": 8.078125,
+            "offsetX": 79.734375
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.__fb-light-mode div:nth-of-type(4) > div > div > div > div:nth-of-type(2) span > span"
+                ],
+                [
+                    "xpath///*[@id=\"mount_0_0_kT\"]/div/div[1]/div/div[5]/div/div/div[2]/div/div/div/div/div/div/div/div[2]/div[2]/div/div/div/div/div/div/div/div/div/div/div/div/div[13]/div/div/div[4]/div/div/div[2]/div[3]/div[4]/div/div/div/div[2]/div/div/div[2]/div[2]/span/span"
+                ],
+                [
+                    "pierce/div.__fb-light-mode div:nth-of-type(4) > div > div > div > div:nth-of-type(2) span > span"
+                ],
+                [
+                    "text/Vis 1 svar"
+                ]
+            ],
+            "offsetY": 4.53125,
+            "offsetX": 36.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div:nth-of-type(7) > div > div > div > div:nth-of-type(2) span > span"
+                ],
+                [
+                    "xpath///*[@id=\"mount_0_0_kT\"]/div/div[1]/div/div[5]/div/div/div[2]/div/div/div/div/div/div/div/div[2]/div[2]/div/div/div/div/div/div/div/div/div/div/div/div/div[13]/div/div/div[4]/div/div/div[2]/div[3]/div[7]/div/div/div/div[2]/div/div/div[2]/div[2]/span/span"
+                ],
+                [
+                    "pierce/div:nth-of-type(7) > div > div > div > div:nth-of-type(2) span > span"
+                ]
+            ],
+            "offsetY": 3.21875,
+            "offsetX": 75.5
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "div.__fb-light-mode div:nth-of-type(4) > div > div.x1c1uobl span > span"
+                ],
+                [
+                    "xpath///*[@id=\"mount_0_0_kT\"]/div/div[1]/div/div[5]/div/div/div[2]/div/div/div/div/div/div/div/div[2]/div[2]/div/div/div/div/div/div/div/div/div/div/div/div/div[13]/div/div/div[4]/div/div/div[2]/div[3]/div[7]/div/div/div/div[2]/div[4]/div/div[2]/div/div[3]/div[2]/span/span"
+                ],
+                [
+                    "pierce/div.__fb-light-mode div:nth-of-type(4) > div > div.x1c1uobl span > span"
+                ]
+            ],
+            "offsetY": 2.9375,
+            "offsetX": 56.5
+        }
+    ]
+}
